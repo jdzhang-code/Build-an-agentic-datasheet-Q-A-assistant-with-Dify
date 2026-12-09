@@ -1,4 +1,4 @@
-# Build a RAG Chatbot with Dify — Datasheet Q&A Assistant
+# Build an agentic datasheet Q&A assistant with Dify
 
 An AI assistant that answers engineering questions about electronic component datasheets: LDOs, DC-DC converters, op amps, ADCs, MOSFETs, interface chips and more. It is built on [Dify](https://dify.ai) with retrieval-augmented generation (RAG). Every answer is taken from the datasheet text and cites the page it came from.
 
